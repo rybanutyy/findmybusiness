@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FINDMYBUSINESS — Найди своё дело</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo" id="homeLogo">
+        FINDMY<span>BUSINESS</span>
+    </div>
+
+    <nav class="navigation">
+        <a href="#how-it-works">Как это работает</a>
+        <a href="#features">Возможности</a>
+    </nav>
+
+    <button class="login-button" type="button">
+        Личный кабинет
+    </button>
+</header>
+
+<main>
+
+    <!-- ГЛАВНАЯ -->
+    <section class="hero" id="home">
+        <p class="subtitle">ТВОЁ БУДУЩЕЕ НАЧИНАЕТСЯ ЗДЕСЬ</p>
+
+        <h1>
+            Найди бизнес,<br>
+            который подходит <span>именно тебе</span>
+        </h1>
+
+        <p class="description">
+            Искусственный интеллект поможет найти направление,
+            которое соответствует твоим интересам, навыкам и бюджету.
+        </p>
+
+        <button id="startButton" type="button">
+            Найти свой бизнес →
+        </button>
+    </section>
+
+    <!-- ИНТЕРВЬЮ -->
+    <section class="interview-section" id="interview">
+        <div class="interview-box">
+
+            <div class="progress-info">
+                <span id="stepLabel">ШАГ 1 ИЗ 4</span>
+                <span id="progressPercent">25%</span>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <h2>Давай найдём твоё направление</h2>
+
+            <p class="interview-description">
+                Сначала расскажи немного о себе.
+                Это поможет подобрать бизнес, который подходит именно тебе.
+            </p>
+
+            <div class="question" id="firstQuestion">
+                <h3>Чем тебе нравится заниматься?</h3>
+
+                <textarea
+                    id="interests"
+                    placeholder="Например: технологии, спорт, путешествия, общение с людьми..."
+                ></textarea>
+            </div>
+
+            <div class="question" id="secondQuestion">
+                <h3>Какие навыки у тебя уже есть?</h3>
+
+                <textarea
+                    id="skills"
+                    placeholder="Например: продажи, дизайн, программирование, организация..."
+                ></textarea>
+            </div>
+
+            <div class="question" id="thirdQuestion">
+                <h3>Какой у тебя стартовый бюджет?</h3>
+
+                <p class="budget-description">
+                    Сколько денег ты готов вложить в своё дело?
+                </p>
+
+                <div class="budget-options">
+
+                    <label class="budget-option">
+                        <input type="radio" name="budget" value="До 30 000 ₽">
+                        <span>До 30 000 ₽</span>
+                    </label>
+
+                    <label class="budget-option">
+                        <input type="radio" name="budget" value="30 000–100 000 ₽">
+                        <span>30 000 – 100 000 ₽</span>
+                    </label>
+
+                    <label class="budget-option">
+                        <input type="radio" name="budget" value="100 000–300 000 ₽">
+                        <span>100 000 – 300 000 ₽</span>
+                    </label>
+
+                    <label class="budget-option">
+                        <input type="radio" name="budget" value="300 000–500 000 ₽">
+                        <span>300 000 – 500 000 ₽</span>
+                    </label>
+
+                    <label class="budget-option">
+                        <input type="radio" name="budget" value="500 000–1 000 000 ₽">
+                        <span>500 000 – 1 000 000 ₽</span>
+                    </label>
+
+                    <label class="budget-option">
+                        <input type="radio" name="budget" value="Более 1 000 000 ₽">
+                        <span>Более 1 000 000 ₽</span>
+                    </label>
+
+                    <label class="budget-option">
+                        <input type="radio" name="budget" value="Пока нет бюджета">
+                        <span>Пока нет бюджета</span>
+                    </label>
+
+                </div>
+            </div>
+
+            <div class="question" id="fourthQuestion">
+                <h3>Какой формат бизнеса тебе ближе?</h3>
+
+                <p class="budget-description">
+                    Выбери, насколько активно ты хочешь участвовать
+                    в работе своего бизнеса.
+                </p>
+
+                <div class="budget-options">
+
+                    <label class="budget-option">
+                        <input type="radio" name="businessType" value="Активный">
+                        <span>
+                            Активный бизнес<br>
+                            <small>Хочу сам участвовать в работе</small>
+                        </span>
+                    </label>
+
+                    <label class="budget-option">
+                        <input type="radio" name="businessType" value="Пассивный">
+                        <span>
+                            Пассивный бизнес<br>
+                            <small>Хочу минимально участвовать</small>
+                        </span>
+                    </label>
+
+                    <label class="budget-option">
+                        <input type="radio" name="businessType" value="Комбинированный">
+                        <span>
+                            Комбинированный<br>
+                            <small>Хочу совмещать управление и делегирование</small>
+                        </span>
+                    </label>
+
+                </div>
+            </div>
+
+            <div class="interview-navigation">
+                <button id="backButton" type="button" disabled>
+                    ← Назад
+                </button>
+
+                <button id="nextButton" type="button">
+                    Продолжить →
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- РЕЗУЛЬТАТЫ ИИ -->
+    <section class="results-section" id="results">
+
+        <div class="results-header">
+            <p class="section-label">ТВОЙ ПЕРСОНАЛЬНЫЙ АНАЛИЗ</p>
+            <h2>Твои бизнес-возможности</h2>
+            <p>
+                Искусственный интеллект подобрал направления
+                на основе твоих ответов.
+            </p>
+        </div>
+
+        <div id="aiResult" class="ai-result">
+            <!-- Здесь появятся ответы ИИ -->
+        </div>
+
+        <div class="analytics-grid">
+
+            <div class="analytics-card">
+                <h3>Сравнение бизнес-идей</h3>
+                <canvas id="businessChart"></canvas>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Структура стартовых вложений</h3>
+                <canvas id="budgetChart"></canvas>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ЛИЧНЫЙ КАБИНЕТ -->
+    <section class="results-section" id="account">
+
+        <div class="results-header">
+            <p class="section-label">ТВОЁ ПРОСТРАНСТВО</p>
+            <h2>Личный кабинет</h2>
+            <p>Здесь будут храниться твои данные и любимые бизнес-идеи.</p>
+        </div>
+
+        <div class="account-content">
+
+            <div class="analytics-card">
+                <h3>👤 Мой профиль</h3>
+                <p>Имя пользователя</p>
+
+                <input
+                    type="text"
+                    id="userName"
+                    placeholder="Введи своё имя"
+                >
+
+                <button id="saveProfileButton" type="button">
+                    Сохранить профиль
+                </button>
+            </div>
+
+            <div class="analytics-card">
+                <h3>⭐ Избранные бизнес-идеи</h3>
+                <div id="favoriteIdeas">
+                    <p>Пока здесь нет сохранённых идей.</p>
+                </div>
+            </div>
+
+            <div class="analytics-card">
+                <h3>📊 История подборов</h3>
+                <div id="analysisHistory">
+                    <p>Здесь будут отображаться твои предыдущие подборы.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <button id="homeFromAccount" type="button">
+            ← Вернуться на главную
+        </button>
+
+    </section>
+
+    <!-- КАК ЭТО РАБОТАЕТ -->
+    <section class="info-section" id="how-it-works">
+        <p class="section-label">ПРОСТО И УДОБНО</p>
+
+        <h2>Как это работает?</h2>
+
+        <div class="info-grid">
+
+            <div class="info-card">
+                <span class="card-number">01</span>
+                <h3>Расскажи о себе</h3>
+                <p>Ответь на вопросы о своих интересах, навыках и бюджете.</p>
+            </div>
+
+            <div class="info-card">
+                <span class="card-number">02</span>
+                <h3>Получи анализ от ИИ</h3>
+                <p>Искусственный интеллект изучит твои ответы и возможности.</p>
+            </div>
+
+            <div class="info-card">
+                <span class="card-number">03</span>
+                <h3>Найди свою идею</h3>
+                <p>Получи подходящие бизнес-направления и план запуска.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ВОЗМОЖНОСТИ -->
+    <section class="info-section" id="features">
+        <p class="section-label">ВОЗМОЖНОСТИ ПЛАТФОРМЫ</p>
+
+        <h2>Всё для старта своего бизнеса</h2>
+
+        <div class="info-grid">
+
+            <div class="info-card">
+                <span class="card-number">01</span>
+                <h3>Персональный подбор</h3>
+                <p>Идеи бизнеса с учётом твоих интересов и навыков.</p>
+            </div>
+
+            <div class="info-card">
+                <span class="card-number">02</span>
+                <h3>Финансовый анализ</h3>
+                <p>Оценка стартовых вложений, расходов и потенциальной прибыли.</p>
+            </div>
+
+            <div class="info-card">
+                <span class="card-number">03</span>
+                <h3>План запуска</h3>
+                <p>Пошаговая стратегия для запуска собственного дела.</p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 FINDMYBUSINESS
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
